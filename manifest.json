@@ -1,0 +1,15 @@
+{
+  "name": "KukuLink",
+  "short_name": "KukuLink",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f5a028",
+  "theme_color": "#f5a028",
+  "icons": [
+    {
+      "src": "assets/logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

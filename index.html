@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KukuLink</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="icon-512.png">
+</head>
+<body>
+
+<div class="splash">
+<img src="icon-512.png" class="logo">
+<h1>KukuLink</h1>
+<p>Modern Poultry Marketplace & Social Platform</p>
+</div>
+
+<header>
+<h1>🐔 KukuLink</h1>
+<nav>
+<a href="#market">Marketplace</a>
+<a href="#vet">Veterinary</a>
+<a href="#social">Social Feed</a>
+<a href="#payments">Payments</a>
+</nav>
+</header>
+
+<section class="hero">
+<div class="overlay">
+<h2>Connect Farmers, Buyers & Veterinary Experts</h2>
+<p>Buy chickens, feeds, eggs, hatchery supplies & more.</p>
+<button onclick="openGoogle()">Search Poultry Near Me</button>
+</div>
+</section>
+
+<section class="cards">
+<div class="card">
+<img src="https://images.unsplash.com/photo-1548550023-2bdb3c5beed7?q=80&w=800&auto=format&fit=crop">
+<h3>Healthy Chickens</h3>
+<p>Premium poultry farming network.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1589927986089-35812388d1f4?q=80&w=800&auto=format&fit=crop">
+<h3>Feeds & Drinkers</h3>
+<p>Buy feeds, drinkers & supplements.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1516467508483-a7212febe31a?q=80&w=800&auto=format&fit=crop">
+<h3>Fresh Eggs</h3>
+<p>Connect to restaurants & hotels.</p>
+</div>
+</section>
+
+<section id="market" class="marketplace">
+<h2>Marketplace</h2>
+<div class="market-grid">
+<div class="market-card"><h3>Broilers</h3><p>$8 each</p><button>Buy</button></div>
+<div class="market-card"><h3>Layers</h3><p>$10 each</p><button>Buy</button></div>
+<div class="market-card"><h3>Feeds</h3><p>$25</p><button>Order</button></div>
+<div class="market-card"><h3>Drinkers</h3><p>$15</p><button>Order</button></div>
+</div>
+</section>
+
+<section id="vet" class="vet">
+<h2>Veterinary Services</h2>
+<div class="vet-box">
+<h3>Dr. Sarah K.</h3>
+<p>Poultry Specialist</p>
+<button onclick="window.location.href='mailto:vet@kukulink.com'">Email Vet</button>
+</div>
+</section>
+
+<section id="social" class="social-feed">
+<h2>Farmer Social Feed</h2>
+<div class="post">
+<h3>Farmer John</h3>
+<p>500 chicks vaccinated today 🚀</p>
+<button>❤️ Like</button>
+<button>💬 Comment</button>
+</div>
+
+<div class="post">
+<h3>Grace Poultry Farm</h3>
+<p>New hatchery setup completed 🐣</p>
+<button>❤️ Like</button>
+<button>💬 Comment</button>
+</div>
+</section>
+
+<section id="payments" class="payments">
+<h2>Payments</h2>
+<div class="payment-box">
+<input type="text" placeholder="Mobile Money Number">
+<input type="number" placeholder="Amount">
+<button>Pay Now</button>
+</div>
+</section>
+
+<section class="links">
+<h2>Quick Links</h2>
+<button onclick="window.open('https://maps.google.com')">Google Maps</button>
+<button onclick="window.open('https://google.com')">Google Search</button>
+<button onclick="window.open('https://youtube.com')">YouTube</button>
+</section>
+
+<footer>
+<h3>KukuLink</h3>
+<p>Connecting Poultry Farmers Across Africa</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
